@@ -22,6 +22,8 @@
 #include "esp_private/panic_internal.h"
 #include "heap_memory_layout.h"
 #include "esp_memory_utils.h"
+#include "esp_debug_helpers.h"
+#include "esp_cpu_utils.h"
 #include "time.h"
 #include "utils.h"
 #include "crash_handler.h"
